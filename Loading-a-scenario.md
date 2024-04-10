@@ -13,11 +13,10 @@ To open a scenario without the calculated results, follow these steps:
 1. Highlight the desired scenario ('Base' in the example below)
 
 1. Click the 
-![image](https://github.com/RSGInc/SRTC_GEN1_TravelModel/assets/58484846/3f5f7035-ceb2-4dea-b6b6-d1b6f3c5fcca)
+![IMG18](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/assets/19113826/30c21519-2fa1-43bd-9477-811ceab5d6ed)
  button highlighted in the picture below at the bottom of the scenario manager window
 
-![image](https://github.com/RSGInc/SRTC_GEN1_TravelModel/assets/58484846/17d54824-0189-4606-81cb-1ade15666f65)
-
+![IMG19](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/assets/19113826/de9ffa5f-5d28-4167-a609-82f273e4cfdf)
 
 ###  Loading a scenario that has been calculated
 
@@ -30,8 +29,7 @@ To open a scenario with the calculated results, follow these steps:
 1. Highlight the desired scenario ('Base' in the example below)
 
 1. Click the 
-![image](https://github.com/RSGInc/SRTC_GEN1_TravelModel/assets/58484846/028112d4-bc69-404c-ad61-5e44dff5b685)
- button highlighted in the picture below at the bottom of the scenario manager window
+![IMG20](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/assets/19113826/6516fbe1-d24a-4c37-8c8c-f8f05325c1da) button highlighted in the picture below at the bottom of the scenario manager window
 
-![image](https://github.com/RSGInc/SRTC_GEN1_TravelModel/assets/58484846/0794b1e4-4161-40f5-9f91-6d7d9b3f24d6)
+![IMG21](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/assets/19113826/f9a2e3d0-b911-4d5b-b25f-3aaf357a1571)
 
