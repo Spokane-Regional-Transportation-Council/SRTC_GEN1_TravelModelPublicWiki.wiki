@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki)
+* [Home](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki)
 
 **Getting started**
 
