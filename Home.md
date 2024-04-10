@@ -6,20 +6,20 @@ Spokane Regional Transportation Council's Travel Demand Model is a PTV Visum 22 
 
 The wiki is organized in the following pages:
 
-[Model Setup](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Setup-Model-System)
+[Model Setup](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Setup-Model-System)
 
-[Running the model](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Running-the-model)
+[Running the model](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Running-the-model)
 
-[Model Inputs](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Model-Inputs)
+[Model Inputs](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Model-Inputs)
 
-[Model Parameters](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Model-Parameters)
+[Model Parameters](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Model-Parameters)
 
-[Model Outputs](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Model-Outputs)
+[Model Outputs](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Model-Outputs)
 
-[Model Reporting Comparison](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Model-Reporting-Comparison)
+[Model Reporting Comparison](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Model-Reporting-Comparison)
 
-[Scenario Creation](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Creating-a-new-scenario)
+[Scenario Creation](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Creating-a-new-scenario)
 
-[Loading a scenario](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Loading-a-scenario)
+[Loading a scenario](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Loading-a-scenario)
 
-[Accessing documentation](https://github.com/RSGInc/SRTC_GEN1_TravelModel/wiki/Model-Documentation)
+[Accessing documentation](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/wiki/Model-Documentation)
