@@ -8,6 +8,6 @@ The SRTC travel demand model runs in Visum 22 through the scenario manager inter
 
 4. Press the green 'play' button, then 'yes' in the popup window.
 
-![image](https://github.com/RSGInc/SRTC_GEN1_TravelModel/assets/58484846/4c64f3ca-6ad7-4b15-bce5-d78713e29e73)
+![IMG8](https://github.com/Spokane-Regional-Transportation-Council/SRTC_GEN1_TravelModelPublicWiki/assets/19113826/b5808c98-d368-4623-873e-93c6486febc3)
 
 The model will open a window for the scenario and begin running through the procedure sequence automatically. The 'Calculation state' field in the 'Scenarios' tab will display the current model step and any errors or messages that may occur during the run.
