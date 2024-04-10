@@ -1,0 +1,1 @@
+Model Documentation, such as the technical report, is available in the 'Documentation' folder in the model directory.
